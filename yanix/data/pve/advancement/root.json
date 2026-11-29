@@ -7,7 +7,7 @@
     "display": {
         "title": "PVE系列成就",
         "description": "PVE系列成就",
-        "icon": "minecraft:zombie_head",
+        "icon": {"id": "minecraft:zombie_head"},
         "frame": "task"
     },
     "parent": "main:root"
