@@ -64,7 +64,7 @@ give @s minecraft:arrow[\
     custom_data={\
         crystal_arrow:1\
     },\
-    item_name='{"text":"水晶箭","color":"aqua"}'\
+    item_name={"text":"水晶箭","color":"aqua"}\
 ] 1
 
 execute in minecraft:kitbattle run tp @s 0 85 0

@@ -11,7 +11,7 @@ give @a[\
     custom_data={\
         crystal_arrow:1\
     },\
-    item_name='{"text":"水晶箭","color":"aqua"}'\
+    item_name={"text":"水晶箭","color":"aqua"}\
 ] 1
 
 scoreboard players reset @a[\
