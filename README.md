@@ -3,7 +3,7 @@
 
 [![Minecraft Version](https://img.shields.io/badge/Minecraft-1.21.11-blue.svg)](https://minecraft.net)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Size](https://img.shields.io/badge/Size-265%20KB-success.svg)]()
+[![Size](https://img.shields.io/badge/Size-294%20KB-success.svg)]()
 [![GitHub Stars](https://img.shields.io/github/stars/bot0201/yanix?style=for-the-badge&logo=github&label=Stars&color=yellow)]()
 
 ## 📖 项目简介
@@ -45,9 +45,17 @@
 
 
 ## 下载
-1. 主页的点击code按钮，下载源代码并解压，然后将`yanix`文件夹拖入服务器端世界文件夹内的`datapacks`目录、输入指令`/reload`重新加载。
-2. 将`generated`文件夹拖入存档目录，用于模拟经营模式的结构生成数据。
-3. (可选，但非常建议)将yanix_resourcepack上传随便一个地方，然后拿到下载链接（可以是*.zip的格式），然后在`server.properties`中配置`resourcepack`为下载链接的URL。
+### 从仓库Release下载数据包
+> 此方法可以下载：**稳定版**、**开发版**、**早期测试版**、**公测版** 数据包
+1. 点击 [Release](https://github.com/bot0201/yanix/releases) 页面，下载对应的版本。
+2. 将下载的 yanix.zip 文件拖入服务器端世界文件夹内的 `datapacks` 目录，输入指令 `/reload` 重新加载。
+3. 将 `generated.zip` 解压后拖入存档目录，用于模拟经营模式的结构生成数据。
+4. (可选，但非常建议) 将 yanix_resourcepack.zip 上传随便一个地方，然后拿到下载链接，然后在 `server.properties` 中配置 `resourcepack` 为下载链接的URL。
+
+### 从源代码下载**开发版**数据包
+1. 主页点击 code 按钮，下载源代码并解压，然后将 `yanix` 文件夹拖入服务器端世界文件夹内的 `datapacks` 目录，输入指令 `/reload` 重新加载。
+2. 将 `generated` 拖入存档目录，用于模拟经营模式的结构生成数据。
+3. (可选，但非常建议) 将 yanix_resourcepack.zip 上传随便一个地方，然后拿到下载链接（可以是 *.zip 的格式），然后在 `server.properties` 中配置 `resourcepack` 为下载链接的URL。
 
 ## 优化历程
 1. 第一次卡顿，tps约15，元凶EntityLookup()
