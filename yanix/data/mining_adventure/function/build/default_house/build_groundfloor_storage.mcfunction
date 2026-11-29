@@ -3,7 +3,7 @@ fill 9 -58 8 9 -60 8 barrel
 setblock 10 -60 8 barrel
 
 # 删按钮
-setblock 10 -59 8 ladder[hanging=false]
+setblock 10 -59 8 ladder[face=wall]
 
 # 删除文字
 execute \
