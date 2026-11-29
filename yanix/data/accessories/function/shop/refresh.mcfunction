@@ -37,10 +37,10 @@ execute \
 item replace block -9 69 -9 container.11 with \
     minecraft:glass[\
         minecraft:custom_data={menu:"accessories",buy:"astronaut_helmet"},\
-        minecraft:item_name='{"text":"宇航员头盔","color":"aqua","italic":false}',\
+        minecraft:item_name={"text":"宇航员头盔","color":"aqua","italic":false},\
         minecraft:lore=[\
-            '{"text":"价格: 3 绿宝石","color":"gold","italic":false}',\
-            '{"text":"装备在头部","color":"gray","italic":false}'\
+            {"text":"价格: 3 绿宝石","color":"gold","italic":false},\
+            {"text":"装备在头部","color":"gray","italic":false}\
         ]\
     ]
 
@@ -53,10 +53,10 @@ execute \
 item replace block -9 69 -9 container.13 with \
     minecraft:lead[\
         minecraft:custom_data={menu:"accessories",buy:"mysterious_goggles"},\
-        minecraft:item_name='{"text":"神秘眼镜","color":"dark_purple","italic":false}',\
+        minecraft:item_name={"text":"神秘眼镜","color":"dark_purple","italic":false},\
         minecraft:lore=[\
-            '{"text":"价格: 3 绿宝石","color":"gold","italic":false}',\
-            '{"text":"装备在头部","color":"gray","italic":false}'\
+            {"text":"价格: 3 绿宝石","color":"gold","italic":false},\
+            {"text":"装备在头部","color":"gray","italic":false}\
         ]\
     ]
 
@@ -69,9 +69,9 @@ execute \
 item replace block -9 69 -9 container.15 with \
     minecraft:light_gray_stained_glass_pane[\
         minecraft:custom_data={menu:"accessories",ui:1},\
-        minecraft:item_name='{"text":"???","color":"dark_gray","italic":false}',\
+        minecraft:item_name={"text":"???","color":"dark_gray","italic":false},\
         minecraft:lore=[\
-            '{"text":"更多饰品即将推出...","color":"gray","italic":false}'\
+            {"text":"更多饰品即将推出...","color":"gray","italic":false}\
         ]\
     ]
 
@@ -85,10 +85,10 @@ execute \
 item replace block -9 69 -9 container.22 with \
     minecraft:writable_book[\
         minecraft:custom_data={menu:"accessories",buy:"dialog"},\
-        minecraft:item_name='{"text":"GUI购买","color":"green","italic":false}',\
+        minecraft:item_name={"text":"GUI购买","color":"green","italic":false},\
         minecraft:lore=[\
-            '{"text":"点击以使用 GUI","color":"gray","italic":false}',\
-            '{"text":"无需跑到箱子前","color":"gray","italic":false}'\
+            {"text":"点击以使用 GUI","color":"gray","italic":false},\
+            {"text":"无需跑到箱子前","color":"gray","italic":false}\
         ]\
     ]
 
@@ -101,5 +101,5 @@ execute \
 item replace block -9 69 -9 container.26 with \
     minecraft:barrier[\
         minecraft:custom_data={menu:"accessories",ui:1},\
-        minecraft:item_name='{"text":"关闭","color":"red","italic":false}'\
+        minecraft:item_name={"text":"关闭","color":"red","italic":false}\
     ]

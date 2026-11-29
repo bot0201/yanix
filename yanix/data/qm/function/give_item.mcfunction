@@ -2,9 +2,9 @@
 function lib:tools/lock_slot/start {"id":"clock","goal":8,"not_dos":8}
 item replace entity @s hotbar.8 with clock[\
     minecraft:custom_data={qm:1,menu:"accessories"},\
-    minecraft:item_name='{"text":"快捷菜单","color":"aqua","italic":false}',\
+    minecraft:item_name={"text":"快捷菜单","color":"aqua","italic":false},\
     minecraft:lore=[\
-        '{"text":"手持以打开快捷箱子菜单","color":"gray","italic":false}'\
+        {"text":"手持以打开快捷箱子菜单","color":"gray","italic":false}\
     ]\
 ]
 
