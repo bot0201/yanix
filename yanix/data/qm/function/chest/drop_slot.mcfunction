@@ -9,6 +9,12 @@ summon item ~ ~1 ~ {\
     Item:{id:"minecraft:stone",count:1},\
     PickupDelay:0\
 }
-$data modify entity @e[type=item,tag=qm_drop,distance=..3,sort=nearest,limit=1] Item set from block ~ ~ ~ Items[{Slot:$(slot)b}]
+$data modify entity @e[\
+    type=     item,\
+    tag=      qm_drop,\
+    distance= ..3,\
+    sort=     nearest,\
+    limit=    1\
+ ] Item set from block ~ ~ ~ Items[{Slot:$(slot)b}]
 tag @e[type=item,tag=qm_drop,distance=..3,sort=nearest,limit=1] remove qm_drop
 $item replace block ~ ~ ~ container.$(slot) with air
