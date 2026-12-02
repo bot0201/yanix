@@ -24,3 +24,4 @@ execute \
     unless entity @s[tag=mysterious_goggles_on] \
     if score @s owns_mysterious_goggles matches 1 \
     run function accessories:execute/mysterious_goggles_on
+    
