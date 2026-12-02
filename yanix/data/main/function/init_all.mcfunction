@@ -22,7 +22,7 @@ scoreboard objectives add v dummy
 scoreboard players set #version db 0
 scoreboard players set #1 v 0
 scoreboard players set #2 v 0
-scoreboard players set #3 v 2
+scoreboard players set #3 v 3
 
 # 版本查询 trigger（玩家 /trigger version set 1）
 scoreboard objectives add version trigger
