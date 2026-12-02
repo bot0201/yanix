@@ -5,16 +5,20 @@ clear @s minecraft:glass[minecraft:custom_data~{buy:"mysterious_goggles"}]
 clear @s minecraft:writable_book[minecraft:custom_data~{buy:"dialog"}]
 
 # 检查是否已拥有
-$execute if score @s $(owns_score) matches 1 run tellraw @s [{"text":"你已拥有$(item_name)！","color":"red"}]
-$execute if score @s $(owns_score) matches 1 run return fail
+$execute \
+    if score @s $(owns_score) matches 1 \
+    run tellraw @s [{"text":"你已拥有$(item_name)！","color":"red"}]
+$execute \
+    if score @s $(owns_score) matches 1 \
+    run return fail
 
 # 检查余额
 execute \
     unless score @s money matches 3.. \
-    run tellraw @s [{"text":"绿宝石不足！需要 3 个绿宝石","color":"red"}]
+    run tellraw @s [{"text":"余额不足！需要 3 点！","color":"red"}]
 execute unless score @s money matches 3.. run return fail
 
-# 扣除 3 块钱
+# 扣除 3 点钱
 scoreboard players remove @s money 3
 
 # 发放饰品
