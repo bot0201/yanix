@@ -39,7 +39,7 @@ item replace block -9 69 -9 container.11 with \
         minecraft:custom_data={menu:"accessories",buy:"astronaut_helmet"},\
         minecraft:item_name={"text":"宇航员头盔","color":"aqua","italic":false},\
         minecraft:lore=[\
-            {"text":"价格: 3 ","color":"gold","italic":false},\
+            {"text":"价格: 3 金币","color":"gold","italic":false},\
             {"text":"装备在头部","color":"gray","italic":false}\
         ]\
     ]
