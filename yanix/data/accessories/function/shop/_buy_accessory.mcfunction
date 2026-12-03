@@ -18,7 +18,7 @@ execute \
     run tellraw @s [{"text":"余额不足！需要 3 金币！","color":"red"}]
 execute unless score @s money matches 3.. run return fail
 
-# 扣除 3 金币钱
+# 扣除 3 金币
 scoreboard players remove @s money 3
 
 # 发放饰品
