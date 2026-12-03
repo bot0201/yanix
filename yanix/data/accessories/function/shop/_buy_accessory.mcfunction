@@ -29,7 +29,7 @@ $tellraw @s [\
         "color":"green"\
     },\
     {\
-        "text":" 你获得了 ",\
+        "text":"你获得了",\
         "color":"white"\
     },\
     {\
