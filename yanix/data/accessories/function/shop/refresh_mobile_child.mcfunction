@@ -21,6 +21,7 @@ function accessories:shop/refresh_mobile_bg_child {slot:21}
 function accessories:shop/refresh_mobile_bg_child {slot:23}
 function accessories:shop/refresh_mobile_bg_child {slot:24}
 function accessories:shop/refresh_mobile_bg_child {slot:25}
+function accessories:shop/refresh_mobile_bg_child {slot:26}
 
 # ---- 商品区 ----
 # slot 11: 宇航员头盔 (3 金币)
@@ -81,15 +82,4 @@ item replace entity @s container.22 with \
             {"text":"点击以使用 GUI","color":"gray","italic":false},\
             {"text":"无需跑到箱子前","color":"gray","italic":false}\
         ]\
-    ]
-
-# slot 26: 关闭
-execute \
-    if items entity @s container.26 * \
-    unless items entity @s container.26 *[custom_data~{menu:"accessories"}] \
-    run function qm:chest/drop_slot_entity {slot:26}
-item replace entity @s container.26 with \
-    minecraft:barrier[\
-        minecraft:custom_data={menu:"accessories",ui:1},\
-        minecraft:item_name={"text":"关闭","color":"red","italic":false}\
     ]
