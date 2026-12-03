@@ -26,9 +26,10 @@ function accessories:shop/refresh_bg_child {slot:21}
 function accessories:shop/refresh_bg_child {slot:23}
 function accessories:shop/refresh_bg_child {slot:24}
 function accessories:shop/refresh_bg_child {slot:25}
+function accessories:shop/refresh_bg_child {slot:26}
 
 # ---- 商品区 ----
-# slot 11: 宇航员头盔 (3 绿宝石)
+# slot 11: 宇航员头盔 (3 金币)
 execute \
     if items block -9 69 -9 container.11 * \
     unless items block -9 69 -9 container.11 *[custom_data~{menu:"accessories"}] \
@@ -39,12 +40,12 @@ item replace block -9 69 -9 container.11 with \
         minecraft:custom_data={menu:"accessories",buy:"astronaut_helmet"},\
         minecraft:item_name={"text":"宇航员头盔","color":"aqua","italic":false},\
         minecraft:lore=[\
-            {"text":"价格: 3 绿宝石","color":"gold","italic":false},\
+            {"text":"价格: 3 金币","color":"gold","italic":false},\
             {"text":"装备在头部","color":"gray","italic":false}\
         ]\
     ]
 
-# slot 13: 神秘眼镜 (3 绿宝石)
+# slot 13: 神秘眼镜 (3 金币)
 execute \
     if items block -9 69 -9 container.13 * \
     unless items block -9 69 -9 container.13 *[custom_data~{menu:"accessories"}] \
@@ -55,7 +56,7 @@ item replace block -9 69 -9 container.13 with \
         minecraft:custom_data={menu:"accessories",buy:"mysterious_goggles"},\
         minecraft:item_name={"text":"神秘眼镜","color":"dark_purple","italic":false},\
         minecraft:lore=[\
-            {"text":"价格: 3 绿宝石","color":"gold","italic":false},\
+            {"text":"价格: 3 金币","color":"gold","italic":false},\
             {"text":"装备在头部","color":"gray","italic":false}\
         ]\
     ]
@@ -90,16 +91,4 @@ item replace block -9 69 -9 container.22 with \
             {"text":"点击以使用 GUI","color":"gray","italic":false},\
             {"text":"无需跑到箱子前","color":"gray","italic":false}\
         ]\
-    ]
-
-# slot 26: 关闭
-execute \
-    if items block -9 69 -9 container.26 * \
-    unless items block -9 69 -9 container.26 *[custom_data~{menu:"accessories"}] \
-    positioned -9 69 -9 \
-    run function qm:chest/drop_slot {slot:26}
-item replace block -9 69 -9 container.26 with \
-    minecraft:barrier[\
-        minecraft:custom_data={menu:"accessories",ui:1},\
-        minecraft:item_name={"text":"关闭","color":"red","italic":false}\
     ]

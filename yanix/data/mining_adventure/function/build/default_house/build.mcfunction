@@ -43,6 +43,9 @@ summon text_display 10 ~2 8 {\
         ]\
     }
 
+# TODO: 补充剩余...
+# 七宗罪：懒
+
 # 成功提示
 tellraw @s [\
     {"text":"小屋建造完成！","color":"green"},\

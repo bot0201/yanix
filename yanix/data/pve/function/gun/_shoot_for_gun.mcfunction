@@ -1,5 +1,7 @@
 # ---- 冷却检查 ----
-$execute unless score @s $(cooldown_score) matches 0 run return 0
+$execute \
+    unless score @s $(cooldown_score) matches 0 \
+    run return 0
 
 # ---- 弹匣检查 ----
 $execute \
@@ -13,11 +15,15 @@ $execute \
 $scoreboard players set @s $(cooldown_score) $(cooldown_value)
 
 # ---- 后座力（无后座标签跳过） ----
-$execute unless entity @s[tag=no_recoil] run function $(recoil_func)
+$execute \
+    unless entity @s[tag=no_recoil] \
+    run function $(recoil_func)
 
 # ---- 消音器伤害标记 ----
 scoreboard players set #supp_active db 0
-execute if score @s attach_muzzle matches 1 run scoreboard players set #supp_active db 1
+execute \
+    if score @s attach_muzzle matches 1 \
+    run scoreboard players set #supp_active db 1
 
 # 伤害归属标签
 $tag @s add $(shooting_tag)
