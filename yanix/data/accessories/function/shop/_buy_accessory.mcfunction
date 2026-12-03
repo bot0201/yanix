@@ -24,18 +24,9 @@ scoreboard players remove @s money 3
 # 发放饰品
 $scoreboard players set @s $(owns_score) 1
 $tellraw @s [\
-    {\
-        "text":"购买成功！",\
-        "color":"green"\
-    },\
-    {\
-        "text":"你获得了",\
-        "color":"white"\
-    },\
-    {\
-        "text":"$(item_name)",\
-        "color":"$(color)"\
-    }\
+    {"text":"购买成功！","color":"green"},\
+    {"text":"你获得了","color":"white"},\
+    {"text":"$(item_name)","color":"$(color)"}\
  ]
 playsound minecraft:entity.player.levelup player @s ~ ~ ~ 1 1
 
