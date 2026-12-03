@@ -15,10 +15,10 @@ $execute \
 # 检查余额
 execute \
     unless score @s money matches 3.. \
-    run tellraw @s [{"text":"余额不足！需要 3 点！","color":"red"}]
+    run tellraw @s [{"text":"余额不足！需要 3 金币！","color":"red"}]
 execute unless score @s money matches 3.. run return fail
 
-# 扣除 3 点钱
+# 扣除 3 金币钱
 scoreboard players remove @s money 3
 
 # 发放饰品

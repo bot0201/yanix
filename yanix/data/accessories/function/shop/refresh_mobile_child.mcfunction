@@ -23,7 +23,7 @@ function accessories:shop/refresh_mobile_bg_child {slot:24}
 function accessories:shop/refresh_mobile_bg_child {slot:25}
 
 # ---- 商品区 ----
-# slot 11: 宇航员头盔 (3 绿宝石)
+# slot 11: 宇航员头盔 (3 金币)
 execute \
     if items entity @s container.11 * \
     unless items entity @s container.11 *[custom_data~{menu:"accessories"}] \
@@ -33,12 +33,12 @@ item replace entity @s container.11 with \
         minecraft:custom_data={menu:"accessories",buy:"astronaut_helmet"},\
         minecraft:item_name={"text":"宇航员头盔","color":"aqua","italic":false},\
         minecraft:lore=[\
-            {"text":"价格: 3 绿宝石","color":"gold","italic":false},\
+            {"text":"价格: 3 金币","color":"gold","italic":false},\
             {"text":"装备在头部","color":"gray","italic":false}\
         ]\
     ]
 
-# slot 13: 神秘眼镜 (3 绿宝石)
+# slot 13: 神秘眼镜 (3 金币)
 execute \
     if items entity @s container.13 * \
     unless items entity @s container.13 *[custom_data~{menu:"accessories"}] \
@@ -48,7 +48,7 @@ item replace entity @s container.13 with \
         minecraft:custom_data={menu:"accessories",buy:"mysterious_goggles"},\
         minecraft:item_name={"text":"神秘眼镜","color":"dark_purple","italic":false},\
         minecraft:lore=[\
-            {"text":"价格: 3 绿宝石","color":"gold","italic":false},\
+            {"text":"价格: 3 金币","color":"gold","italic":false},\
             {"text":"装备在头部","color":"gray","italic":false}\
         ]\
     ]
