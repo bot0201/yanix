@@ -12,6 +12,15 @@
       "contents": [
         {"text": "你收到了一条传送请求！", "color": "white"},
         {"text": "\n"},
+        {"text": "来自玩家 UID: ", "color": "gray"},
+        {
+          "score": {
+            "name": "@s",
+            "objective": "tpa_req_from"
+          },
+          "color": "yellow"
+        },
+        {"text": "\n"},
         {"text": "请选择接受或拒绝。", "color": "gray"}
       ]
     }
