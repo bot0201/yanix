@@ -6,6 +6,3 @@ execute \
     store result storage minecraft:queued_tpa_player_find uid int 1 \
     run scoreboard players get @s tpa
 function misc:tpa/trigger/first/macro with storage minecraft:queued_tpa_player_find uid
-
-# 检查是否成功
-execute if data storage minecraft:queued_tpa_player_find result
