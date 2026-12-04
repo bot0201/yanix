@@ -25,3 +25,8 @@ execute \
 execute \
     if score @s tpacancel matches 1.. \
     run function misc:tpa/cancel
+
+# 返回上一位置
+execute \
+    if score @s back matches 1.. \
+    run function misc:tpa/back/act
