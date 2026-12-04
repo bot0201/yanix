@@ -1,1 +1,1 @@
-scoreboard objectives add tpa trigger
+scoreboard objectives add tpa_first trigger
