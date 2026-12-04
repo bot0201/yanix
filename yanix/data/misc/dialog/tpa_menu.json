@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "TPA 传送",
+    "color": "aqua",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "width": 280,
+      "contents": [
+        {"text": "按住 Tab 键查看玩家列表，名字右侧的数字就是 UID。", "color": "gray"},
+        {"text": "\n\n"},
+        {"text": "/trigger tpa set <uid>", "color": "yellow"},
+        {"text": "  请求传送到对方\n", "color": "white"},
+        {"text": "/trigger tpahere set <uid>", "color": "yellow"},
+        {"text": "  请求对方传送到你\n", "color": "white"},
+        {"text": "/trigger back set 1", "color": "yellow"},
+        {"text": "  返回上一位置", "color": "white"}
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "label": {"text": "返回上一位置", "color": "gold"},
+      "width": 240,
+      "tooltip": {"text": "回到你上次传送前的位置"},
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger back set 1"
+      }
+    }
+  ],
+  "columns": 1,
+  "can_close_with_escape": true,
+  "after_action": "close"
+}
