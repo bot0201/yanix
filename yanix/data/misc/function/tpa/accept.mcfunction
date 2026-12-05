@@ -2,14 +2,7 @@
 scoreboard players set @s tpaccept 0
 
 # 读取并匹配请求者
-execute \
-    store result score #tpa_requester db \
-    run scoreboard players get @s tpa_req_from
-tag @a remove tpa_requester_player
-execute \
-    as @a \
-    if score @s uid = #tpa_requester db \
-    run tag @s add tpa_requester_player
+function lib:tools/match_uid {objective:"tpa_req_from", tag:"tpa_requester_player"}
 
 # 请求者已离线：清理并结束
 execute \

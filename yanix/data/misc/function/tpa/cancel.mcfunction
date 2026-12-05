@@ -2,14 +2,7 @@
 scoreboard players set @s tpacancel 0
 
 # 读取目标并匹配
-execute \
-    store result score #tpa_target db \
-    run scoreboard players get @s tpa_tp_to
-tag @a remove tpa_target_player
-execute \
-    as @a \
-    if score @s uid = #tpa_target db \
-    run tag @s add tpa_target_player
+function lib:tools/match_uid {objective:"tpa_tp_to", tag:"tpa_target_player"}
 
 # 清理接收端状态并通知
 execute \
