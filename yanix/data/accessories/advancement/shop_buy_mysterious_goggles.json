@@ -8,7 +8,7 @@
 					"items": "minecraft:lead",
 					"components": {
 					  	"minecraft:custom_data": {
-							"shop": "accessories",
+							"menu": "accessories",
 							"buy": "mysterious_goggles"
 					  	}
 					}
