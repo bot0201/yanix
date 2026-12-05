@@ -1,3 +1,5 @@
+scoreboard players set @s buy_mysterious_goggles 0
+
 function accessories:shop/_buy_accessory \
     {\
         owns_score:"owns_mysterious_goggles",\
