@@ -3,6 +3,9 @@ function lib:tools/match_uid {objective:"tpa_tp_to", tag:"tpa_target_player"}
 
 execute \
     unless entity @p[tag=tpa_target_player] \
+    run tellraw @s {"text":"对方已离线，你的传送请求已失效！","color":"red"}
+execute \
+    unless entity @p[tag=tpa_target_player] \
     run scoreboard players set @s tpa_tp_to 0
 execute \
     unless entity @p[tag=tpa_target_player] \
