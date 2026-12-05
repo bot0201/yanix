@@ -8,7 +8,7 @@
   	  	  	  		  	"items": "minecraft:glass",
   	  	  	  		  	"components": {
   	  	  	  		  	  	"minecraft:custom_data": {
-  	  	  	  		  	  	  	"shop": "accessories",
+  	  	  	  		  	  	  	"menu": "accessories",
   	  	  	  		  	  	  	"buy": "astronaut_helmet"
   	  	  	  		  	  	}
   	  	  	  		  	}
