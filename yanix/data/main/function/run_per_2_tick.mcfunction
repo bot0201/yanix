@@ -54,5 +54,9 @@ function main:snowball_menu/dialog
 function main:snowball_menu/trigger_handler
 function main:version/trigger_handler
 
+# TPA 系统：对话框与请求超时
+function misc:tpa/dialog
+function misc:tpa/timeout
+
 # 附属数据包 API：每 2 tick 钩子
 function #main:affiliated/tick_2
