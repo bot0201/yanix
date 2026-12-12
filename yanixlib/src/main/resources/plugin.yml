@@ -1,0 +1,15 @@
+name: YanixLib
+version: 1.0.0
+main: dev.yanix.yanixlib.YanixLibPlugin
+api-version: '1.21.11'
+description: Datapack integration APIs for Yanix
+author: Yanix
+commands:
+  yanixlib:
+    description: YanixLib datapack bridge
+    usage: /yanixlib
+    permission: yanixlib.use
+permissions:
+  yanixlib.use:
+    description: Use YanixLib datapack bridge commands
+    default: op

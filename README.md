@@ -35,6 +35,7 @@
 ## 📋 前置依赖
 - 需要服务端安装 [Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.64450) 插件（用于 `mining_adventure` 模式地皮与PVE等地图）。
 > 没错，就这一个，不过也是深度依赖，不然只剩下一个主城了
+- 可选安装 [YanixLib](./docs/yanixlib.md)（Minecraft 1.21.11 Purpur），为附属数据包提供插件消息、外部时间戳和受限文件读写接口。
 
 ### 🏆 其他游戏模式
 *   **模拟经营**（mining_adventure）：基于 `uid` 计分板（可以自动注册，与AuthMe插件完全没有关系），实现“每人一世界”的专属地皮生成。
