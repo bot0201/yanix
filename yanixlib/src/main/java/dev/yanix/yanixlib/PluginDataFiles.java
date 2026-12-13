@@ -1,8 +1,8 @@
 package dev.yanix.yanixlib;
 
-import java.io.FileAlreadyExistsException;
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
+import java.nio.file.FileAlreadyExistsException;
 import java.nio.file.Files;
 import java.nio.file.LinkOption;
 import java.nio.file.Path;
