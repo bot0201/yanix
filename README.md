@@ -35,6 +35,7 @@
 ## 📋 前置依赖
 - 需要服务端安装 [Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.64450) 插件（用于 `mining_adventure` 模式地皮与PVE等地图）。
 > 没错，就这一个，不过也是深度依赖，不然只剩下一个主城了
+- 可选安装 [YanixLib](./docs/yanixlib.md)（Minecraft 1.21.11 Purpur），为附属数据包提供插件消息、外部时间戳和受限文件读写接口。
 
 ### 🏆 其他游戏模式
 *   **模拟经营**（mining_adventure）：基于 `uid` 计分板（可以自动注册，与AuthMe插件完全没有关系），实现“每人一世界”的专属地皮生成。
@@ -56,6 +57,15 @@
 1. 主页点击 code 按钮，下载源代码并解压，然后将 `yanix` 文件夹拖入服务器端世界文件夹内的 `datapacks` 目录，输入指令 `/reload` 重新加载。
 2. 将 `generated` 拖入存档目录，用于模拟经营模式的结构生成数据。
 3. (可选，但非常建议) 将 yanix_resourcepack.zip 上传随便一个地方，然后拿到下载链接（可以是 *.zip 的格式），然后在 `server.properties` 中配置 `resourcepack` 为下载链接的URL。
+
+## 🔌 安装 YanixLib 插件（可选）
+YanixLib 为附属数据包提供插件消息、外部时间戳与受限文件读写接口；未使用相关附属数据包时可跳过。
+
+1. 下载 `YanixLib.jar`：在 [Actions](https://github.com/bot0201/yanix/actions) 的 `Build YanixLib` 工作流产物中下载，或在 `yanixlib` 目录执行 `mvn package` 自行构建。
+2. 将 `YanixLib.jar` 放入服务器 `plugins` 目录并启动服务器。
+3. 首次启动后，可在 `plugins/YanixLib/config.yml` 调整时间服务端点（仅接受 HTTPS 地址）。
+
+> 接口文档见 [docs/yanixlib.md](./docs/yanixlib.md)。
 
 ## 优化历程
 1. 第一次卡顿，tps约15，元凶EntityLookup()
