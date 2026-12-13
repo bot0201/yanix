@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "TPA - Teleport",
+    "color": "aqua",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "width": 280,
+      "contents": [
+        {"text": "Hold Tab to view the player list. The number next to each name is their UID.", "color": "gray"},
+        {"text": "\n\n"},
+        {"text": "/trigger tpaen_tpa set <uid>", "color": "yellow"},
+        {"text": "  Request to teleport to them\n", "color": "white"},
+        {"text": "/trigger tpaen_tpahere set <uid>", "color": "yellow"},
+        {"text": "  Request them to teleport to you\n", "color": "white"},
+        {"text": "/trigger tpaen_back set 1", "color": "yellow"},
+        {"text": "  Return to previous location", "color": "white"}
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "label": {"text": "Return", "color": "gold"},
+      "width": 240,
+      "tooltip": {"text": "Return to where you were before teleporting"},
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger tpaen_back set 1"
+      }
+    }
+  ],
+  "columns": 1,
+  "can_close_with_escape": true,
+  "after_action": "close"
+}
