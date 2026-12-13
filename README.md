@@ -58,6 +58,15 @@
 2. 将 `generated` 拖入存档目录，用于模拟经营模式的结构生成数据。
 3. (可选，但非常建议) 将 yanix_resourcepack.zip 上传随便一个地方，然后拿到下载链接（可以是 *.zip 的格式），然后在 `server.properties` 中配置 `resourcepack` 为下载链接的URL。
 
+## 🔌 安装 YanixLib 插件（可选）
+YanixLib 为附属数据包提供插件消息、外部时间戳与受限文件读写接口；未使用相关附属数据包时可跳过。
+
+1. 下载 `YanixLib.jar`：在 [Actions](https://github.com/bot0201/yanix/actions) 的 `Build YanixLib` 工作流产物中下载，或在 `yanixlib` 目录执行 `mvn package` 自行构建。
+2. 将 `YanixLib.jar` 放入服务器 `plugins` 目录并启动服务器。
+3. 首次启动后，可在 `plugins/YanixLib/config.yml` 调整时间服务端点（仅接受 HTTPS 地址）。
+
+> 接口文档见 [docs/yanixlib.md](./docs/yanixlib.md)。
+
 ## 优化历程
 1. 第一次卡顿，tps约15，元凶EntityLookup()
 > 应对：大幅度整改、优化，使用三级控制系统
