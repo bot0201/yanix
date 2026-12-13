@@ -6,5 +6,9 @@ execute \
     if items entity @s container.* *[custom_data~{menu:"accessories"}] \
     run function accessories:shop/take_detect_child
 
+execute \
+    if items entity @s container.* *[custom_data~{menu:"hub"}] \
+    run function qm:take_detect_hub_child
+
 # 清理无动作的 ui 物品（背景板等，所有菜单通用）
 clear @s *[custom_data~{ui:1}]

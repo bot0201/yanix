@@ -3,6 +3,6 @@
 # 需 as 持有 qm 时钟的玩家并 at @s 执行
 # ========================================
 execute \
-    if items entity @s weapon.* clock[custom_data~{menu:"accessories"}] \
+    if items entity @s weapon.* clock[custom_data~{menu:"hub"}] \
     anchored eyes \
-    run summon chest_minecart ^ ^ ^ {Tags:["qm","qm_accessories"]}
+    run summon chest_minecart ^ ^ ^ {Tags:["qm","qm_hub"]}
