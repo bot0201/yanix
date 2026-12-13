@@ -1,0 +1,49 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "Teleport Request",
+    "color": "gold",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "width": 240,
+      "contents": [
+        {"text": "You received a teleport request!", "color": "white"},
+        {"text": "\n"},
+        {"text": "From player UID: ", "color": "gray"},
+        {
+          "score": {
+            "name": "@s",
+            "objective": "tpaen_req_from"
+          },
+          "color": "yellow"
+        },
+        {"text": "\n"},
+        {"text": "Choose Accept or Deny.", "color": "gray"}
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "label": {"text": "Accept", "color": "green"},
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger tpaen_accept set 1"
+      }
+    },
+    {
+      "label": {"text": "Deny", "color": "red"},
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger tpaen_deny set 1"
+      }
+    }
+  ],
+  "columns": 2,
+  "can_close_with_escape": true,
+  "after_action": "close"
+}
