@@ -20,9 +20,11 @@ jobs:
         with:
           distribution: temurin
           java-version: "21"
+          cache: maven
+          cache-dependency-path: yanixlib/pom.xml
 
       - name: Build with Maven
-        run: mvn -B -f yanixlib/pom.xml package
+        run: mvn -B -s settings.xml -f yanixlib/pom.xml package
 
       - name: Upload YanixLib artifact
         uses: actions/upload-artifact@v4
