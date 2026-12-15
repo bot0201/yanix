@@ -10,6 +10,3 @@ give @s minecraft:snowball[\
 
 # 添加对话框请求标签（由 run_per_2_tick 以 server 身份处理）
 tag @s add request_snowball_menu
-
-# 重置成就触发器
-advancement revoke @s only main:snowball_menu

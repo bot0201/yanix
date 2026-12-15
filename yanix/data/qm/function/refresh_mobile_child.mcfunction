@@ -5,3 +5,7 @@
 execute \
     if entity @s[tag=qm_accessories] \
     run function accessories:shop/refresh_mobile_child
+
+execute \
+    if entity @s[tag=qm_hub] \
+    run function qm:refresh_hub_child

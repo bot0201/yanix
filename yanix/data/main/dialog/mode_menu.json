@@ -1,0 +1,54 @@
+{
+    "type": "minecraft:multi_action",
+    "title": {
+        "text": "切换游玩模式",
+        "color": "gold",
+        "bold": true
+    },
+    "body": [
+        {
+            "type": "minecraft:plain_message",
+            "width": 300,
+            "contents": [
+                {"text": "选择要进入的模式", "color": "gray", "italic": true},
+                {"text": "\n"},
+                {"text": "切换时会自动退出当前模式", "color": "white"}
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "label": {"text": "空岛生存", "color": "aqua"},
+            "tooltip": {"text": "进入空岛生存模式"},
+            "action": {
+                "type": "minecraft:run_command",
+                "command": "trigger mode_skyblock set 1"
+            }
+        },
+        {
+            "label": {"text": "PVE 尸潮", "color": "red"},
+            "tooltip": {"text": "进入 PVE 尸潮防守模式"},
+            "action": {
+                "type": "minecraft:run_command",
+                "command": "trigger mode_pve set 1"
+            }
+        },
+        {
+            "label": {"text": "模拟经营", "color": "green"},
+            "tooltip": {"text": "进入挖矿冒险（模拟经营）"},
+            "action": {
+                "type": "minecraft:run_command",
+                "command": "trigger mode_mining set 1"
+            }
+        },
+        {
+            "label": {"text": "职业战争", "color": "light_purple"},
+            "tooltip": {"text": "进入职业战争模式"},
+            "action": {
+                "type": "minecraft:run_command",
+                "command": "trigger mode_job set 1"
+            }
+        }
+    ],
+    "columns": 1
+}

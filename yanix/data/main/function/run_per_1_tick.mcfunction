@@ -19,5 +19,8 @@ function mining_adventure:power/tick
 # 快捷菜单（qm）- 手持 qm 时钟召唤/回收箱子菜单
 function qm:tick
 
+# 菜单雪球 - 检测投掷（using_item 对雪球不生效，改为检测投掷物实体）
+function main:snowball_menu/detect
+
 # 附属数据包 API：每 tick 钩子
 function #main:affiliated/tick_1

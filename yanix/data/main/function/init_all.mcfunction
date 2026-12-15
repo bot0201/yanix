@@ -35,6 +35,7 @@ function pve:init
 function lib:init
 function job:init
 function main:init
+function main:mode/init
 function main:snowball_menu/init
 function accessories:init
 function qm:init

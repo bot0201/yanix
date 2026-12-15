@@ -27,6 +27,9 @@ function qm:take_detect
 # 快捷菜单 trigger 处理
 function qm:trigger_handler
 
+# 模式切换 trigger 处理
+function main:mode/handle
+
 # 模拟经营卖矿 trigger 处理
 function mining_adventure:sell/trigger_handler
 
@@ -53,6 +56,7 @@ function mining_adventure:sell/dialog
 function main:snowball_menu/dialog
 function main:snowball_menu/trigger_handler
 function main:version/trigger_handler
+function main:mode/dialog_show
 
 # TPA 系统：对话框与请求超时
 function misc:tpa/dialog
