@@ -14,7 +14,10 @@ function pve:start_game/reset_misc
 # ---- 清除饰品标签（不删除 have_* 和 *_on，补枪开局不应损失饰品） ----
 
 # ---- 添加 PVE 游戏标签 ----
-tag @a add gaming_pve
+execute \
+    as @a \
+    if dimension minecraft:pve \
+    run tag @s add gaming_pve
 
 # ---- 清除背包并分发武器 ----
 function pve:start_game/give_guns
