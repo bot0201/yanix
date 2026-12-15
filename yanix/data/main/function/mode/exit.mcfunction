@@ -30,6 +30,6 @@ tag @s remove no_invisible
 tag @s remove will_tp
 
 # ---- 职业战争技能瞬态分数 ----
-scoreboard players reset @s used_bow
+scoreboard players set @s used_bow 0
 scoreboard players reset @s skill_fearless_cd
 scoreboard players reset @s skill_fearless_cd_seconds
